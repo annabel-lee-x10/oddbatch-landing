@@ -20,7 +20,7 @@ export default function FourFoldPrivacyPage() {
       </nav>
 
       <div className={styles.body}>
-        <p className={styles.updated}>Last updated: 30 November 2026</p>
+        <p className={styles.updated}>Last updated: 1 December 2026</p>
         <h1 className={styles.title}>FourFold Privacy Policy</h1>
 
         <section className={styles.section}>
@@ -28,7 +28,7 @@ export default function FourFoldPrivacyPage() {
           <p className={styles.text}>
             This policy covers FourFold, a planner app for iPhone and iPad, and is provided by
             FourFold&apos;s developer. Contact:{" "}
-            <a href="mailto:hello@oddbatch.app" className={styles.link}>hello@oddbatch.app</a>.
+            <a href="mailto:fourfold@oddbatch.app" className={styles.link}>fourfold@oddbatch.app</a>.
             It is written with reference to Singapore&apos;s Personal Data Protection Act (PDPA)
             and, where applicable, the GDPR.
           </p>
@@ -108,7 +108,7 @@ export default function FourFoldPrivacyPage() {
             We hold no personal data from the app. If you email us, we keep that
             correspondence only as long as needed to handle your query, and you may ask us to
             delete it at{" "}
-            <a href="mailto:hello@oddbatch.app" className={styles.link}>hello@oddbatch.app</a>.
+            <a href="mailto:fourfold@oddbatch.app" className={styles.link}>fourfold@oddbatch.app</a>.
             If you are in the EU or UK, you may complain to your local supervisory authority;
             in Singapore, to the PDPC.
           </p>
