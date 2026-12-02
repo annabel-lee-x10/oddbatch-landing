@@ -14,11 +14,20 @@ export const apps: App[] = [
     url: "https://fluxcareers.oddbatch.app",
     category: "tool",
   },
+  // promptVault is off the shelf for now. It comes back once it has moved
+  // to its oddbatch address (https://promptvault.oddbatch.app).
+  // To restore, uncomment the entry below and update its url to that address.
+  // {
+  //   slug: "promptvault",
+  //   name: "promptVault",
+  //   tagline: "Your local prompt library.",
+  //   url: "https://promptvault.anaken.one",
+  //   category: "tool",
+  // },
   {
-    slug: "promptvault",
-    name: "promptVault",
-    tagline: "Your local prompt library.",
-    url: "https://promptvault.anaken.one",
-    category: "tool",
+    slug: "fourfold",
+    name: "FourFold",
+    tagline: "A planner that sorts tasks into four quadrants, with Kanban boards and a calendar.",
+    url: "https://apps.apple.com/app/id6840250932",
   },
 ];
