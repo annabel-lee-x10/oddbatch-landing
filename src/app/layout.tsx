@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { Fraunces } from "next/font/google";
+import { Archivo } from "next/font/google";
 import "./globals.css";
 
 const jetbrainsMono = localFont({
@@ -10,12 +10,11 @@ const jetbrainsMono = localFont({
   preload: true,
 });
 
-const fraunces = Fraunces({
+const archivo = Archivo({
   subsets: ["latin"],
-  variable: "--font-fraunces",
+  variable: "--font-archivo",
   display: "swap",
-  axes: ["opsz"],
-  style: ["normal", "italic"],
+  axes: ["wdth"],
 });
 
 export const metadata: Metadata = {
@@ -50,7 +49,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${jetbrainsMono.variable} ${fraunces.variable}`}>
+    <html lang="en" className={`${jetbrainsMono.variable} ${archivo.variable}`}>
       <head>
         {/* Restore persisted theme before first paint to avoid flash */}
         <script

@@ -3,68 +3,83 @@ import { apps } from "../../content/apps";
 import ThemeToggle from "./components/ThemeToggle";
 import styles from "./page.module.css";
 
+// Each release gets a flat colour block, in shelf order.
+const blocks = [styles.blockOrange, styles.blockBlue, styles.blockInk];
+
 export default function Home() {
+  const count = apps.length;
+
   return (
     <div className={styles.wrap}>
 
-      <div className={styles.top}>
-        <div className={styles.mark}>
-          <span className={styles.dollar}>$</span>
-          <span>oddbatch</span>
-          <span className={styles.caret} aria-hidden="true"></span>
+      <header className={styles.top}>
+        <Link href="/" className={styles.mark}>$oddbatch</Link>
+        <nav className={styles.nav}>
+          <a href="#batch">Batch 01</a>
+          <a href="#submit">Submit</a>
+          <ThemeToggle className={styles.toggle} />
+        </nav>
+      </header>
+
+      <section className={styles.hero}>
+        <h1 className={styles.headline}>
+          A quiet shelf
+          <br />
+          for small apps.
+        </h1>
+        <div className={styles.heroFoot}>
+          <p className={styles.lede}>
+            Independent tools built by people without marketing teams.
+            Good ones are hard to find.
+          </p>
+          <p className={styles.tag}>No rankings. No cut.</p>
         </div>
-        <ThemeToggle className={styles.toggle} />
-      </div>
+      </section>
 
-      <h1 className={styles.headline}>
-        A <em className={styles.em}>quiet</em> shelf for small apps.
-      </h1>
+      <section id="batch" className={styles.batch}>
+        <div className={styles.batchBar}>
+          <h2 className={styles.batchTitle}>Batch 01</h2>
+          <span>
+            {count} {count === 1 ? "release" : "releases"}
+          </span>
+        </div>
 
-      <p className={styles.lede}>
-        Independent tools built by people without marketing teams. Collected
-        here because the good ones are hard to find.
-      </p>
-
-      <section className={styles.shelf}>
-        <div className={styles.rule}></div>
-        <div className={styles.label}>On the shelf</div>
-        <div className={styles.rule}></div>
-
-        {apps.map((app) => (
-          <Link key={app.slug} href={`/apps/${app.slug}`} className={styles.item}>
-            <span className={styles.caretmark}>&gt;</span>
-            <span className={styles.body}>
-              <span className={styles.head}>
-                <span className={styles.name}>{app.name}</span>
-                <span className={styles.appSlug}>[{app.slug}]</span>
+        <div className={styles.grid}>
+          {apps.map((app, i) => (
+            <Link
+              key={app.slug}
+              href={`/apps/${app.slug}`}
+              className={`${styles.release} ${blocks[i % blocks.length]}`}
+            >
+              <span className={styles.releaseMeta}>
+                <span>{String(i + 1).padStart(2, "0")}</span>
+                {app.platform ? <span>{app.platform}</span> : null}
               </span>
-              <span className={styles.note}>{app.tagline}</span>
-            </span>
-          </Link>
-        ))}
+              <span className={styles.releaseBody}>
+                <span className={styles.releaseName}>{app.name}</span>
+                <span className={styles.releaseNote}>{app.tagline}</span>
+              </span>
+            </Link>
+          ))}
+        </div>
       </section>
 
-      <section className={styles.submit}>
-        <div className={styles.rule}></div>
-        <div className={styles.label}>Submit</div>
-        <p className={styles.submitText}>
-          Built something small and useful? Send it over &mdash;{" "}
-          <a href="mailto:hello@oddbatch.app">hello@oddbatch.app</a>
-        </p>
+      <section id="submit" className={styles.submit}>
+        <div className={styles.submitText}>
+          <p className={styles.submitKicker}>Batch 02 is open</p>
+          <h2 className={styles.submitTitle}>Made something small and useful?</h2>
+        </div>
+        <a href="mailto:hello@oddbatch.app" className={styles.submitButton}>
+          hello@oddbatch.app
+        </a>
       </section>
-
-      <div className={styles.spacer}></div>
 
       <footer className={styles.footer}>
-        <div className={styles.rule}></div>
-        <p className={styles.fine}>
-          Not affiliated with any of them. No rankings, no cut. Just a shelf.
-        </p>
-        <div className={styles.meta}>
-          <span>oddbatch.app</span>
-          <Link href="/privacy" className={styles.privacyLink}>Privacy</Link>
+        <span>Not affiliated with any app listed. Just a shelf.</span>
+        <span className={styles.footerLinks}>
+          <Link href="/privacy">Privacy</Link>
           <span>2026</span>
-        </div>
+        </span>
       </footer>
 
     </div>
