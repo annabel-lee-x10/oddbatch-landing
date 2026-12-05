@@ -8,13 +8,21 @@ Brand scope document: docs/scope-2026-08-31.md
 
 ## Hard rules
 
-- Dark terminal aesthetic only. Background #141210. No warm cream, no serif.
-- Type: JetBrains Mono variable, self-hosted from public/fonts/. No other typeface.
-- No CSS framework. No Tailwind. Styles live in src/app/globals.css and page.module.css.
+- Look: "release sheet" (chosen Dec 2026). A small label's release list, not an app-store grid.
+  Bone ground #ece8df in light, #141210 in dark. Ink #111111 / #ece8df.
+- Each shelf entry is a flat colour block (#e2541e orange, #2433e0 blue, then ink),
+  on an uneven 12-column grid (7 + 5, then 5 + 7). No rounded cards, no shadows,
+  no gradients, no emoji, no centred hero.
+- Type: Archivo (via next/font/google, wdth axis) for headlines, app names and body copy;
+  big headings are uppercase, weight 800, condensed. JetBrains Mono, self-hosted from
+  public/fonts/, for labels, nav and small meta. No other typeface. No serif.
+- Colour tokens live in src/app/globals.css. Text links use --accent (#b23c10 light,
+  #f07a45 dark); the bright block colours are not for small text.
+- No CSS framework. No Tailwind. Styles live in globals.css and the CSS modules.
 - No UI or component library. No icon packages.
-- No client components unless there is a proven need. The page ships zero JavaScript.
+- No client components unless there is a proven need. ThemeToggle is the only one.
 - Dependencies stay at next, react, react-dom. Adding one is a decision to raise with Root.
-- Accent #d4a852 appears at most twice on the page: wordmark prompt char and italic emphasis.
+- The approved mockup is the Design canvas "Oddbatch landing - 3 directions", artboard C.
 
 ## Voice
 

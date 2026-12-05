@@ -4,6 +4,7 @@ export type App = {
   tagline: string;
   url: string;
   category?: string;
+  platform?: string;
 };
 
 export const apps: App[] = [
@@ -13,6 +14,7 @@ export const apps: App[] = [
     tagline: "Tailor your CV in minutes.",
     url: "https://fluxcareers.oddbatch.app",
     category: "tool",
+    platform: "Web",
   },
   // promptVault is off the shelf for now. It comes back once it has moved
   // to its oddbatch address (https://promptvault.oddbatch.app).
@@ -29,5 +31,6 @@ export const apps: App[] = [
     name: "FourFold",
     tagline: "A planner that sorts tasks into four quadrants, with Kanban boards and a calendar.",
     url: "https://apps.apple.com/app/id6840250932",
+    platform: "iOS",
   },
 ];
