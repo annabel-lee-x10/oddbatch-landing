@@ -189,7 +189,7 @@
   line-height: 0.9;
   letter-spacing: -0.02em;
   text-transform: uppercase;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 .releaseNote {
@@ -293,6 +293,10 @@
     grid-column: span 12;
     min-height: 320px;
     padding: 24px;
+  }
+
+  .releaseName {
+    font-size: clamp(32px, 11vw, 56px);
   }
 
   .submit {
