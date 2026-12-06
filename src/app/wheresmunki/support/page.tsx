@@ -40,7 +40,7 @@ export default function WheresMunkiSupportPage() {
         <section className={styles.section}>
           <h2 className={styles.heading}>Common questions</h2>
           <p className={styles.text}>
-            The game will not load a ranked game. Ranked modes and the leaderboard need an internet connection. Without one, the game still plays, but those scores are not added to the leaderboard.
+            The game will not load a ranked game. Ranked modes and the leaderboard need an internet connection. Without one, the game still plays. If the connection drops during a ranked game, the score is kept on your device and sent when you are back online.
           </p>
           <p className={styles.text}>
             My progress is gone. Progress is saved on the device. It does not move between devices or between the app and the website.
