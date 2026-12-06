@@ -26,7 +26,7 @@ export default function WheresMunkiPrivacyPage() {
         <section className={styles.section}>
           <h2 className={styles.heading}>1. Who this covers</h2>
           <p className={styles.text}>
-            This policy covers Where&apos;s Munki, a find-the-cat game for iPhone and iPad and on the web at wheresmunki.oddbatch.app, and is provided by its developer. Contact: <a href="mailto:hello@oddbatch.app" className={styles.link}>hello@oddbatch.app</a>. It is written with reference to Singapore&apos;s Personal Data Protection Act (PDPA) and, where applicable, the GDPR.
+            This policy covers Where&apos;s Munki, a find-the-cat game for iPhone and iPad and on the web at wheresmunki.oddbatch.app, and is provided by its developer. Contact: <a href="mailto:wheresmunki@oddbatch.app" className={styles.link}>wheresmunki@oddbatch.app</a>. It is written with reference to Singapore&apos;s Personal Data Protection Act (PDPA) and, where applicable, the GDPR.
           </p>
         </section>
 
@@ -77,7 +77,7 @@ export default function WheresMunkiPrivacyPage() {
         <section className={styles.section}>
           <h2 className={styles.heading}>7. Retention and your rights</h2>
           <p className={styles.text}>
-            Leaderboard entries are kept while the leaderboard runs. To remove a nickname or score, or to report a name, email <a href="mailto:hello@oddbatch.app" className={styles.link}>hello@oddbatch.app</a> with the nickname and the date. We respond within 30 days. If you are in the EU or UK, you may complain to your local supervisory authority; in Singapore, to the PDPC.
+            Leaderboard entries are kept while the leaderboard runs. To remove a nickname or score, or to report a name, email <a href="mailto:wheresmunki@oddbatch.app" className={styles.link}>wheresmunki@oddbatch.app</a> with the nickname and the date. We respond within 30 days. If you are in the EU or UK, you may complain to your local supervisory authority; in Singapore, to the PDPC.
           </p>
         </section>
 

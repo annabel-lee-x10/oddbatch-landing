@@ -26,7 +26,7 @@ export default function WheresMunkiSupportPage() {
         <section className={styles.section}>
           <h2 className={styles.heading}>Contact</h2>
           <p className={styles.text}>
-            Questions, bugs or a leaderboard name to report: email <a href="mailto:hello@oddbatch.app" className={styles.link}>hello@oddbatch.app</a>. Include your device and iOS version if something is not working.
+            Questions, bugs or a leaderboard name to report: email <a href="mailto:wheresmunki@oddbatch.app" className={styles.link}>wheresmunki@oddbatch.app</a>. Include your device and iOS version if something is not working.
           </p>
         </section>
 
