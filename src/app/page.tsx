@@ -45,22 +45,36 @@ export default function Home() {
         </div>
 
         <div className={styles.grid}>
-          {apps.map((app, i) => (
-            <Link
-              key={app.slug}
-              href={`/apps/${app.slug}`}
-              className={`${styles.release} ${blocks[i % blocks.length]}`}
-            >
-              <span className={styles.releaseMeta}>
-                <span>{String(i + 1).padStart(2, "0")}</span>
-                {app.platform ? <span>{app.platform}</span> : null}
-              </span>
-              <span className={styles.releaseBody}>
-                <span className={styles.releaseName}>{app.name}</span>
-                <span className={styles.releaseNote}>{app.tagline}</span>
-              </span>
-            </Link>
-          ))}
+          {apps.map((app, i) => {
+            const className = `${styles.release} ${blocks[i % blocks.length]}`;
+            const inner = (
+              <>
+                <span className={styles.releaseMeta}>
+                  <span>{String(i + 1).padStart(2, "0")}</span>
+                  {app.platform ? <span>{app.platform}</span> : null}
+                </span>
+                <span className={styles.releaseBody}>
+                  <span className={styles.releaseName}>{app.name}</span>
+                  <span className={styles.releaseNote}>{app.tagline}</span>
+                </span>
+              </>
+            );
+            return app.direct ? (
+              <a
+                key={app.slug}
+                href={app.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={className}
+              >
+                {inner}
+              </a>
+            ) : (
+              <Link key={app.slug} href={`/apps/${app.slug}`} className={className}>
+                {inner}
+              </Link>
+            );
+          })}
         </div>
       </section>
 

@@ -4,7 +4,7 @@ import { apps } from "../../../../content/apps";
 import styles from "./app.module.css";
 
 export function generateStaticParams() {
-  return apps.map((app) => ({ slug: app.slug }));
+  return apps.filter((app) => !app.direct).map((app) => ({ slug: app.slug }));
 }
 
 export async function generateMetadata({
@@ -27,7 +27,7 @@ export default async function AppPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const app = apps.find((a) => a.slug === slug);
+  const app = apps.find((a) => a.slug === slug && !a.direct);
   if (!app) notFound();
 
   return (

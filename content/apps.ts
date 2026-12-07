@@ -5,6 +5,8 @@ export type App = {
   url: string;
   category?: string;
   platform?: string;
+  // true: the shelf links straight to url, with no /apps/[slug] page.
+  direct?: boolean;
 };
 
 export const apps: App[] = [
@@ -40,5 +42,6 @@ export const apps: App[] = [
     url: "https://munkibsidestudios.oddbatch.app",
     category: "stickers",
     platform: "Web",
+    direct: true,
   },
 ];
