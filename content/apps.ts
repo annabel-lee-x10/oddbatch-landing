@@ -33,4 +33,12 @@ export const apps: App[] = [
     url: "https://apps.apple.com/app/id6840250932",
     platform: "iOS",
   },
+  {
+    slug: "munkibsidestudios",
+    name: "Munki B-Side Studios",
+    tagline: "Animated stickers of nine cats, with a quiz and two small games.",
+    url: "https://munkibsidestudios.oddbatch.app",
+    category: "stickers",
+    platform: "Web",
+  },
 ];
