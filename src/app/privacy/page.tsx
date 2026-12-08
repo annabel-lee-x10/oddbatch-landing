@@ -3,7 +3,7 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — oddbatch",
+  title: "Privacy Policy · oddbatch",
   description: "Privacy policy for oddbatch.app.",
   alternates: {
     canonical: "https://oddbatch.app/privacy",

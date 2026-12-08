@@ -1,0 +1,109 @@
+/* Shared page frame: container, top bar, footer and shelf colour blocks. */
+.wrap {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- top bar --- */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 0;
+  font-size: 14px;
+}
+
+.mark {
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.nav a:hover,
+.mark:hover {
+  color: var(--accent);
+}
+
+.toggle {
+  font: inherit;
+  font-size: 14px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 16px;
+  border: 0;
+  background: var(--ink);
+  color: var(--bg);
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+.toggle:hover {
+  background: var(--accent);
+}
+
+/* --- footer --- */
+.footer {
+  margin-top: auto;
+  padding: 32px 0 48px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 13px;
+}
+
+.footerLinks {
+  display: flex;
+  gap: 24px;
+}
+
+.footerLinks a {
+  color: var(--ink);
+}
+
+.footerLinks a:hover {
+  color: var(--accent);
+}
+
+/* --- shelf colour blocks --- */
+.blockOrange {
+  background: var(--block-orange);
+  color: #111;
+}
+
+.blockBlue {
+  background: var(--block-blue);
+  color: #f4f1ea;
+}
+
+.blockInk {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+@media (max-width: 720px) {
+  .wrap {
+    padding: 0 16px;
+  }
+
+  .nav {
+    gap: 16px;
+  }
+}
