@@ -16,6 +16,10 @@ Brand scope document: docs/scope-2026-08-31.md
 - Type: Archivo (via next/font/google, wdth axis) for headlines, app names and body copy;
   big headings are uppercase, weight 800, condensed. JetBrains Mono, self-hosted from
   public/fonts/, for labels, nav and small meta. No other typeface. No serif.
+- Seasonal themes: the palette above is the permanent default. A season (content/seasons.ts,
+  dates inclusive, visitor's local day) may only override colour tokens via
+  html[data-season="<slug>"] in globals.css, and may show its own marquee band. Type, grid
+  and layout never change per season. Preview any season with ?season=<slug>.
 - Colour tokens live in src/app/globals.css. Text links use --accent (#b23c10 light,
   #f07a45 dark); the bright block colours are not for small text.
 - No CSS framework. No Tailwind. Styles live in globals.css and the CSS modules.

@@ -85,17 +85,17 @@
 /* --- shelf colour blocks --- */
 .blockOrange {
   background: var(--block-orange);
-  color: #111;
+  color: var(--on-block-orange);
 }
 
 .blockBlue {
   background: var(--block-blue);
-  color: #f4f1ea;
+  color: var(--on-block-blue);
 }
 
 .blockInk {
-  background: var(--ink);
-  color: var(--bg);
+  background: var(--block-third);
+  color: var(--on-block-third);
 }
 
 @media (max-width: 720px) {

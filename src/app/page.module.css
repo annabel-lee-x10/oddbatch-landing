@@ -173,7 +173,7 @@
 
 .submitButton:hover {
   background: var(--block-orange);
-  color: #111;
+  color: var(--on-block-orange);
 }
 
 /* --- mobile --- */
@@ -192,5 +192,53 @@
   .submit {
     margin-top: 64px;
     padding: 28px 24px;
+  }
+}
+
+/* --- seasonal marquee: hidden unless its season is on --- */
+.marquee {
+  display: none;
+  overflow: hidden;
+  background: var(--block-orange);
+  color: var(--on-block-orange);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.marquee:hover .marqueeTrack {
+  animation-play-state: paused;
+}
+
+.marqueeGroup {
+  display: flex;
+}
+
+.marqueeItem {
+  padding: 12px 0;
+}
+
+.marqueeItem::after {
+  content: "+";
+  padding: 0 24px;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marqueeTrack {
+    animation: none;
   }
 }

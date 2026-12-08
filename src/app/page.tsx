@@ -6,6 +6,8 @@ import { blockClass } from "./components/shelf";
 import site from "./components/site.module.css";
 import styles from "./page.module.css";
 
+const holidayLines = ["Holiday edition", "Same shelf, different paint", "Batch 02 is open", "Back to normal on 3 January"];
+
 export default function Home() {
   const count = apps.length;
 
@@ -13,6 +15,18 @@ export default function Home() {
     <div className={site.wrap}>
 
       <SiteHeader />
+
+      <div className={styles.marquee} data-season-note="holidays">
+        <div className={styles.marqueeTrack}>
+          {[0, 1].map((copy) => (
+            <span key={copy} className={styles.marqueeGroup} aria-hidden={copy === 1 ? true : undefined}>
+              {holidayLines.map((line) => (
+                <span key={line} className={styles.marqueeItem}>{line}</span>
+              ))}
+            </span>
+          ))}
+        </div>
+      </div>
 
       <section className={styles.hero}>
         <h1 className={styles.headline}>
