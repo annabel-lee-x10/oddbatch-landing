@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Archivo } from "next/font/google";
 import "./globals.css";
+import { seasons } from "../../content/seasons";
 
 const jetbrainsMono = localFont({
   src: "../../public/fonts/JetBrainsMono-var.woff2",
@@ -53,7 +54,7 @@ export default function RootLayout({
         {/* Restore persisted theme before first paint to avoid flash */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('oddbatch-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();`,
+            __html: `(function(){var d=document.documentElement;try{var t=localStorage.getItem('oddbatch-theme');if(t==='dark')d.setAttribute('data-theme','dark');}catch(e){}try{var q=new URLSearchParams(location.search);var p=q.get('season');var s=${JSON.stringify(seasons)};var t0=new Date(),z=function(v){return(v<10?'0':'')+v;},n=t0.getFullYear()+'-'+z(t0.getMonth()+1)+'-'+z(t0.getDate());var on=p!==null?p:(s.filter(function(x){return x.start<=n&&n<=x.end;})[0]||{}).slug;if(on)d.setAttribute('data-season',on);if(q.get('theme')==='dark')d.setAttribute('data-theme','dark');}catch(e){}})();`,
           }}
         />
       </head>

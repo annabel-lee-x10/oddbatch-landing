@@ -10,6 +10,11 @@
   --mark: color-mix(in oklab, var(--block-orange) 30%, var(--bg));
   --block-orange: #e2541e;
   --block-blue: #2433e0;
+  --on-block-orange: #111111;
+  --on-block-blue: #f4f1ea;
+  /* Third block follows ink by default, so it flips with the theme. */
+  --block-third: var(--ink);
+  --on-block-third: var(--bg);
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-display: var(--font-archivo), "Arial Narrow", Arial, sans-serif;
   /* Older pages still ask for --font-serif; it now maps to the display face. */
@@ -25,6 +30,25 @@ html[data-theme="dark"] {
   --line: #2e2923;
   --accent: #f07a45;
   --linkline: #4a443b;
+}
+
+/* --- seasons: token overrides only, layered on the default --- */
+html[data-season="holidays"] {
+  --block-orange: #a3101c;
+  --block-blue: #1c5236;
+  --on-block-orange: #f4f1ea;
+  --on-block-blue: #f4f1ea;
+  --block-third: #d9a53a;
+  --on-block-third: #111111;
+  --accent: #a3101c;
+}
+html[data-season="holidays"][data-theme="dark"] {
+  --block-orange: #c42330;
+  --block-blue: #2a7550;
+  --accent: #ff8a8f;
+}
+html[data-season="holidays"] [data-season-note="holidays"] {
+  display: block;
 }
 
 /* --- reset --- */
