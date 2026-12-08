@@ -1,25 +1,18 @@
 import Link from "next/link";
 import { apps } from "../../content/apps";
-import ThemeToggle from "./components/ThemeToggle";
+import SiteHeader from "./components/SiteHeader";
+import SiteFooter from "./components/SiteFooter";
+import { blockClass } from "./components/shelf";
+import site from "./components/site.module.css";
 import styles from "./page.module.css";
-
-// Each release gets a flat colour block, in shelf order.
-const blocks = [styles.blockOrange, styles.blockBlue, styles.blockInk];
 
 export default function Home() {
   const count = apps.length;
 
   return (
-    <div className={styles.wrap}>
+    <div className={site.wrap}>
 
-      <header className={styles.top}>
-        <Link href="/" className={styles.mark}>$oddbatch</Link>
-        <nav className={styles.nav}>
-          <a href="#batch">Batch 01</a>
-          <a href="#submit">Submit</a>
-          <ThemeToggle className={styles.toggle} />
-        </nav>
-      </header>
+      <SiteHeader />
 
       <section className={styles.hero}>
         <h1 className={styles.headline}>
@@ -46,7 +39,7 @@ export default function Home() {
 
         <div className={styles.grid}>
           {apps.map((app, i) => {
-            const className = `${styles.release} ${blocks[i % blocks.length]}`;
+            const className = `${styles.release} ${blockClass(i)}`;
             const inner = (
               <>
                 <span className={styles.releaseMeta}>
@@ -88,13 +81,7 @@ export default function Home() {
         </a>
       </section>
 
-      <footer className={styles.footer}>
-        <span>Not affiliated with any app listed. Just a shelf.</span>
-        <span className={styles.footerLinks}>
-          <Link href="/privacy">Privacy</Link>
-          <span>2026</span>
-        </span>
-      </footer>
+      <SiteFooter />
 
     </div>
   );

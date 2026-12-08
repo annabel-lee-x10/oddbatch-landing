@@ -18,7 +18,7 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
-  title: "oddbatch — a quiet shelf for small apps",
+  title: "oddbatch · a quiet shelf for small apps",
   description:
     "Independent tools built by people without marketing teams. Collected here because the good ones are hard to find.",
   metadataBase: new URL("https://oddbatch.app"),
@@ -30,7 +30,6 @@ export const metadata: Metadata = {
     description: "A quiet shelf for small apps.",
     url: "https://oddbatch.app",
     type: "website",
-    images: [{ url: "/og.png" }],
   },
   twitter: {
     card: "summary_large_image",
