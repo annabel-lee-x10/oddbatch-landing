@@ -38,7 +38,6 @@ v0 has no logic and therefore no tests, on purpose. From v1
 ## Adding shelf entries
 
 content/apps.ts only. Descriptions under 90 characters.
-At most one Root app in any batch, never listed first.
 
 ## Growth path
 
