@@ -9,6 +9,8 @@ const extraPaths = [
   "/fourfold/privacy",
   "/wheresmunki/privacy",
   "/wheresmunki/support",
+  "/munkikitchen/privacy",
+  "/munkikitchen/support",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
